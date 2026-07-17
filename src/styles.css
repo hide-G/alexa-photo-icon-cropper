@@ -98,6 +98,47 @@ fieldset {
   border-radius: 50%;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  background: var(--surface);
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 1px 4px rgba(7, 31, 42, 0.06);
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.language-toggle:hover {
+  border-color: var(--accent);
+  background: rgba(11, 129, 144, 0.05);
+  transform: translateY(-1px);
+}
+
+.language-toggle:focus-visible {
+  outline: 3px solid rgba(11, 129, 144, 0.25);
+  outline-offset: 2px;
+}
+
+.language-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 .privacy-badge {
   display: flex;
   align-items: center;
@@ -790,6 +831,17 @@ footer .author-credit a:hover {
 
   .brand {
     font-size: 0.9rem;
+  }
+
+  .header-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .language-toggle {
+    min-height: 30px;
+    padding: 5px 9px;
+    font-size: 0.72rem;
   }
 
   .privacy-badge {
