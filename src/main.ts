@@ -165,6 +165,11 @@ app.innerHTML = `
   <footer>
     <p>Alexa Photo Icon Cropper</p>
     <p>AmazonおよびAlexaの公式サービスではありません。</p>
+    <p class="author-credit">
+      <a href="https://x.com/nagata_hideyuki" target="_blank" rel="noopener noreferrer">
+        長田英幸 (Hideyuki Nagata) / AWS Community Builder - AI Engineering
+      </a>
+    </p>
   </footer>
 `;
 

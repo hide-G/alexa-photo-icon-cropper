@@ -734,6 +734,20 @@ footer p:first-child {
   color: var(--ink);
 }
 
+footer .author-credit {
+  margin-top: 12px;
+}
+
+footer .author-credit a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+footer .author-credit a:hover {
+  text-decoration: underline;
+}
+
 /* ===== Utilities ===== */
 .is-hidden {
   display: none !important;
