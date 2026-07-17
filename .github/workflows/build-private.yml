@@ -1,0 +1,34 @@
+name: Build private preview
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build static site
+        run: npm run build
+      - name: Upload private site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: alexa-photo-icon-cropper
+          path: dist
+          retention-days: 14
+          if-no-files-found: error
